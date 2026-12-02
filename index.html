@@ -119,7 +119,6 @@
             filter: brightness(0.95);
         }
 
-        .app-item.dormdeal  { background: linear-gradient(135deg, #7C5AF5 0%, #4F31D4 100%); }
         .app-item.tidal     { background: linear-gradient(135deg, #35b8f0 0%, #1278b8 100%); }
         .app-item.micron    { background: linear-gradient(135deg, #827b7b 0%, #ba0000 100%); }
         .app-item.justop    { background: linear-gradient(135deg, #2A2523 0%, #12100F 100%); }
@@ -141,8 +140,6 @@
             flex-shrink: 0;
         }
 
-        .app-item.dormdeal .app-icon { background: transparent; overflow: hidden; }
-        .app-item.dormdeal .app-icon img { width: 100%; height: 100%; object-fit: cover; }
         .app-item.tidal    .app-icon { background: transparent; overflow: hidden; }
         .app-item.tidal    .app-icon img { width: 100%; height: 100%; object-fit: cover; }
         .app-item.micron   .app-icon { background: #c7c7cc; }
@@ -175,18 +172,14 @@
             border-radius: 20px;
         }
 
-        .app-item.dormdeal .app-platform { background: rgba(255,255,255,0.22); color: #fff; }
         .app-item.tidal    .app-platform { background: rgba(255,255,255,0.22); color: #fff; }
         .app-item.micron   .app-platform { background: #c7c7cc; color: #3a3a3c; }
         .app-item.justop   .app-platform { background: rgba(255,255,255,0.16); color: #F4F1EC; }
 
-        .app-item.dormdeal .app-name,
         .app-item.tidal    .app-name { color: #fff; }
 
-        .app-item.dormdeal .app-desc,
         .app-item.tidal    .app-desc { color: rgba(255,255,255,0.75); }
 
-        .app-item.dormdeal .app-arrow,
         .app-item.tidal    .app-arrow { color: rgba(255,255,255,0.5); }
 
         .app-arrow {
@@ -334,17 +327,17 @@
 
                 <p class="apps-label">Apps</p>
                 <div class="app-list">
-                    <a href="/DormDeal" class="app-item dormdeal">
+                    <a href="/Justop" class="app-item justop">
                         <div class="app-item-left">
-                            <div class="app-icon"><img src="/DormDeal/icon.png" alt="DormDeal icon"></div>
+                            <div class="app-icon"><img src="/Justop/icon.png" alt="Justop icon"></div>
                             <div>
-                                <div class="app-name">DormDeal</div>
-                                <div class="app-desc">Campus marketplace for verified college students</div>
+                                <div class="app-name">Justop</div>
+                                <div class="app-desc">Block the apps you can't put down</div>
                             </div>
                         </div>
                         <div class="app-item-right">
-                            <span class="app-platform">iOS · Android</span>
-                            <span class="app-arrow">›</span>
+                            <span class="app-platform">iOS</span>
+                            <span class="app-arrow">&rsaquo;</span>
                         </div>
                     </a>
 
@@ -373,20 +366,6 @@
                         <div class="app-item-right">
                             <span class="app-platform">macOS</span>
                             <span class="app-arrow">›</span>
-                        </div>
-                    </a>
-
-                    <a href="/Justop" class="app-item justop">
-                        <div class="app-item-left">
-                            <div class="app-icon"><img src="/Justop/icon.png" alt="Justop icon"></div>
-                            <div>
-                                <div class="app-name">Justop</div>
-                                <div class="app-desc">Block the apps you can't put down</div>
-                            </div>
-                        </div>
-                        <div class="app-item-right">
-                            <span class="app-platform">iOS</span>
-                            <span class="app-arrow">&rsaquo;</span>
                         </div>
                     </a>
                 </div>
